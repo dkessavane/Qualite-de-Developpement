@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="r5a08.example.project.UserGreatingTest" tests="1" skipped="0" failures="0" errors="0" timestamp="2025-09-30T18:52:04" hostname="DESKTOP-7QQHLM1" time="0.012">
+  <properties/>
+  <testcase name="when_empty_string_provided_should_throw_exception()" classname="r5a08.example.project.UserGreatingTest" time="0.012"/>
+  <system-out><![CDATA[]]></system-out>
+  <system-err><![CDATA[]]></system-err>
+</testsuite>
